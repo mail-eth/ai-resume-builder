@@ -7,7 +7,6 @@ Professional resume and cover letter generator using Xiaomi MiMo with ATS optimi
 - Powered by Xiaomi MiMo API
 - Simple and intuitive interface
 - Real-time processing
-- Token consumption: 200K tokens/day
 
 ## 🚀 Quick Start
 
